@@ -1,0 +1,5 @@
+[2026-07-26 22:15:01] INFO [AuthService] Successful login for user: admin from IP: 192.168.1.10
+[2026-07-26 22:15:04] WARN [Firewall] Multiple failed login attempts detected from IP: 192.168.1.25 (Brute Force Suspected)
+[2026-07-26 22:15:10] ERROR [Database] SQL Injection payload dropped on endpoint /api/login?user=admin' OR '1'='1 from IP: 103.45.12.90
+[2026-07-26 22:15:18] CRITICAL [MalwareScanner] Unauthorized binary execution blocked on Host-PC-07
+[2026-07-26 22:15:25] INFO [AuthService] Password reset requested for user: gowthami
